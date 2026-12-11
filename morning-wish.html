@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Good Morning Ustani Jee</title>
+<meta name="claude:search" content="An animated Islamic good morning greeting for a respected teacher (Ustani jee). Tap to open: a night sky turns to sunrise over a mosque skyline, with golden Arabic Assalamu alaikum, a good morning wish and heartfelt duas. Floating petals and sparkles.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;overflow:hidden;background:#0a1030;font-family:Poppins,system-ui,sans-serif;color:#fff}
+.sky{position:fixed;inset:0;transition:opacity 4s ease}
+#night{background:linear-gradient(#050a24,#101a4a 60%,#2a2a6a)}
+#dawn{background:linear-gradient(#1c3b7a 0%,#e0709a 45%,#ffb26b 75%,#ffe9a8 100%);opacity:0}
+body.open #dawn{opacity:1}
+body.open #night{opacity:0}
+.star{position:fixed;width:2px;height:2px;background:#fff;border-radius:50%;animation:tw 3s infinite;transition:opacity 3s}
+body.open .star{opacity:0!important}
+@keyframes tw{50%{opacity:.15;transform:scale(.6)}}
+.sun{position:fixed;left:50%;bottom:-120px;width:170px;height:170px;margin-left:-85px;border-radius:50%;background:radial-gradient(circle,#fffbe0,#ffd45a 45%,#ff9f1c);box-shadow:0 0 80px 40px #ffc86688;transition:transform 5s cubic-bezier(.2,.7,.2,1);z-index:1}
+body.open .sun{transform:translateY(-34vh)}
+.city{position:fixed;left:0;right:0;bottom:0;width:100%;height:24vh;z-index:3;display:block}
+#intro{position:fixed;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity 1s,visibility 1s;text-align:center;padding:20px}
+body.open #intro{opacity:0;visibility:hidden}
+.moon{font-size:84px;filter:drop-shadow(0 0 25px #ffe9a8);animation:fl 4s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-14px)}}
+#intro h2{font-family:"Great Vibes",cursive;font-weight:400;font-size:2.4rem;color:#ffe9a8}
+#tap{font:600 1rem Poppins,sans-serif;color:#2a1a00;background:linear-gradient(135deg,#ffe9a8,#ffb300);border:0;border-radius:40px;padding:16px 34px;box-shadow:0 0 0 0 #ffd45aaa;animation:pulse 1.8s infinite;cursor:pointer}
+@keyframes pulse{to{box-shadow:0 0 0 24px #ffd45a00}}
+#wish{position:fixed;inset:0;z-index:5;display:flex;align-items:flex-start;justify-content:center;padding:6vh 18px 22vh;overflow-y:auto;pointer-events:none}
+.card{max-width:480px;width:100%;text-align:center;padding:26px 20px;border-radius:28px;background:#ffffff1f;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid #ffffff55;box-shadow:0 20px 60px #0004;opacity:0;transform:translateY(40px) scale(.96);transition:all 1.6s cubic-bezier(.2,.8,.2,1) 3s}
+body.open .card{opacity:1;transform:none}
+.ar{font-family:Amiri,serif;font-size:2rem;line-height:1.6;background:linear-gradient(90deg,#fff3b0,#ffc300,#fff3b0);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 3s linear infinite;direction:rtl}
+@keyframes sh{to{background-position:-200% 0}}
+.name{font-family:"Great Vibes",cursive;font-size:3rem;line-height:1.1;margin:6px 0;color:#fff;text-shadow:0 2px 20px #ff7aa2}
+.gm{letter-spacing:.3em;text-transform:uppercase;font-size:.85rem;color:#fff3b0;margin-bottom:14px}
+.msg{font-weight:300;line-height:1.7;font-size:.98rem;margin-bottom:14px;text-shadow:0 1px 8px #0006}
+.d{font-size:.95rem;line-height:1.6;margin:9px 0;padding:10px 12px;border-radius:14px;background:#00000026;opacity:0;transform:translateX(-20px);transition:all .9s ease}
+body.open .d{opacity:1;transform:none}
+.end{margin-top:14px;font-family:"Great Vibes",cursive;font-size:1.7rem;color:#fff3b0;opacity:0;transition:opacity 2s 10s}
+body.open .end{opacity:1}
+.p{position:fixed;bottom:-30px;z-index:4;pointer-events:none;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+@media (prefers-reduced-motion:reduce){.sun,.card,.d,.end,.sky{transition-duration:.01s;transition-delay:0s}.p,.moon,.star,#tap,.ar{animation:none}}
+</style>
+</head>
+<body>
+<div class="sky" id="night"></div>
+<div class="sky" id="dawn"></div>
+<div class="sun"></div>
+<svg class="city" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><path fill="#0b1226" d="M0 100V78h30V60l5-8 5 8v18h20V70q18-30 36 0v8h14V40l4-14 4 14v38h10V66q22-38 44 0v12h14V36l4-18 4 18v42h16V72q26-44 52 0v6h20V50l4-12 4 12v28h26V64l6-10 6 10v14h24V58l4-8 4 8v20h30v22z"/></svg>
+<div id="intro">
+  <div class="moon">🌙</div>
+  <h2>A special wish for you, Ustani Jee</h2>
+  <button id="tap">Tap to open 💌</button>
+</div>
+<div id="wish"><div class="card">
+  <div class="ar">السلام عليكم ورحمة الله وبركاته</div>
+  <div class="name">Ustani Jee</div>
+  <div class="gm">Good Morning</div>
+  <p class="msg">May this morning bring you peace, health and happiness. Thank you for teaching, guiding and inspiring me.</p>
+  <div class="d" style="transition-delay:5s">🤲 May Allah bless your day with ease and barakah.</div>
+  <div class="d" style="transition-delay:6.5s">🤲 May Allah grant you good health, a long life and honour in both worlds.</div>
+  <div class="d" style="transition-delay:8s">🤲 May Allah fill your home with joy and accept all your efforts.</div>
+  <div class="d" style="transition-delay:9.5s">🤲 Ameen, Ya Rabbal Alameen.</div>
+  <div class="end">With respect and duas, your student</div>
+</div></div>
+<script>
+var b=document.body;
+for(var i=0;i<60;i++){var s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*70+'%';s.style.animationDelay=Math.random()*3+'s';b.appendChild(s)}
+var E=['🌸','✨','🌼','🌟','🪷','💛'];
+function petal(){var p=document.createElement('span');p.className='p';p.textContent=E[Math.floor(Math.random()*E.length)];p.style.left=Math.random()*100+'%';p.style.fontSize=(14+Math.random()*18)+'px';p.style.animationDuration=(7+Math.random()*7)+'s';b.appendChild(p);setTimeout(function(){p.remove()},15000)}
+document.getElementById('tap').onclick=function(){b.classList.add('open');petal();setInterval(petal,600)};
+</script>
+</body>
+</html>
